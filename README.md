@@ -15,7 +15,7 @@
   <a href="https://github.com/anesdevv/residence-management-system"><img alt="RÉSIVO" src="https://img.shields.io/badge/%F0%9F%8F%A0%20R%C3%89SIVO-quellencode-0f172a?style=flat-square&logo=github&logoColor=white" /></a>
   <img alt="Ausbildungsstart August 2027" src="https://img.shields.io/badge/Ausbildungsstart-August%202027-0ea5e9?style=flat-square" />
   <img alt="Standort bundesweit offen" src="https://img.shields.io/badge/Standort-bundesweit%20offen-0ea5e9?style=flat-square" />
-  <img alt="Deutsch B1" src="https://img.shields.io/badge/Deutsch-B1%20%E2%86%92%20B2-f59e0b?style=flat-square" />
+  <img alt="Deutsch B1" src="https://img.shields.io/badge/Deutsch-A2%20%E2%86%92%20B2-f59e0b?style=flat-square" />
 </p>
 
 ---
