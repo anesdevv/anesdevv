@@ -4,265 +4,281 @@
 <meta charset="utf-8" />
 <title>Lebenslauf – Sebai Anes</title>
 <style>
-  @page { size: A4; margin: 10mm 13mm; }
-
+  @page { size: A4; margin: 12mm 14mm; }
   * { box-sizing: border-box; }
-
   html, body {
     margin: 0;
     padding: 0;
-    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
-    font-size: 9.1pt;
-    line-height: 1.25;
-    color: #111827;
+    font-family: "Segoe UI", Arial, "Helvetica Neue", Helvetica, sans-serif;
+    font-size: 9pt;
+    line-height: 1.38;
+    color: #1E293B;
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
   }
+  a { color: #0D7180; text-decoration: none; }
+  .page { width: 100%; }
 
-  .sheet { width: 100%; }
-
-  /* ---------- Header ---------- */
-  header { display: flex; gap: 9mm; align-items: flex-start; margin-bottom: 3mm; }
-
-  .head-main { flex: 1; }
-
+  /* Header */
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 8mm;
+    padding-bottom: 3.2mm;
+    margin-bottom: 3.6mm;
+    border-bottom: 2px solid #0D7180;
+  }
+  .head-text { flex: 1; }
+  .eyebrow {
+    font-size: 7.5pt;
+    font-weight: 700;
+    letter-spacing: 1.1pt;
+    text-transform: uppercase;
+    color: #0D7180;
+    margin-bottom: 0.8mm;
+  }
   h1 {
-    font-size: 18.5pt;
+    font-size: 20pt;
     line-height: 1.08;
     margin: 0 0 1mm 0;
-    letter-spacing: -0.2pt;
-    color: #0f172a;
+    color: #0B1B33;
+    letter-spacing: -0.3pt;
   }
-
-  .target {
-    font-size: 9.8pt;
-    font-weight: bold;
-    color: #1d4ed8;
-    margin: 0 0 1.8mm 0;
+  .headline {
+    font-size: 10pt;
+    font-weight: 700;
+    color: #0B1B33;
+    margin: 0 0 0.6mm 0;
   }
-
-  .contact { font-size: 8.6pt; color: #374151; }
-  .contact div { margin-bottom: 0.2mm; }
-
+  .subheadline {
+    font-size: 8.3pt;
+    color: #475569;
+    margin: 0 0 1.4mm 0;
+  }
+  .avail {
+    display: inline-block;
+    font-size: 8pt;
+    font-weight: 600;
+    color: #0B1B33;
+    background: #EFF6F8;
+    border: 1px solid #BFE0E5;
+    border-radius: 3px;
+    padding: 0.9mm 2.4mm;
+  }
   .photo {
-    width: 30mm;
-    height: 38mm;
-    border: 1px solid #d1d5db;
-    border-radius: 1.5mm;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    font-size: 6.8pt;
-    color: #9ca3af;
+    width: 28mm;
+    height: 36mm;
+    object-fit: cover;
+    border-radius: 3px;
+    border: 1px solid #CBD5E1;
     flex: none;
   }
 
-  /* ---------- Sections ---------- */
-  section { margin-top: 2.2mm; break-inside: avoid; }
-
-  h2 {
-    font-size: 9.1pt;
-    text-transform: uppercase;
-    letter-spacing: 0.9pt;
-    color: #0f172a;
-    border-bottom: 1px solid #0f172a;
-    padding-bottom: 0.6mm;
-    margin: 0 0 1.3mm 0;
+  /* Two-column DIN grid */
+  .grid {
+    display: flex;
+    gap: 6mm;
+    align-items: flex-start;
+  }
+  .side {
+    width: 33%;
+    flex: none;
+    background: #F6F9FC;
+    border: 1px solid #E2E8F0;
+    border-radius: 4px;
+    padding: 3.2mm 3.6mm;
+  }
+  .main {
+    flex: 1;
+    min-width: 0;
   }
 
-  .entry { margin-bottom: 1.5mm; break-inside: avoid; }
-  .entry:last-child { margin-bottom: 0; }
+  h2 {
+    font-size: 8.5pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.85pt;
+    color: #0D7180;
+    border-bottom: 1px solid #CBD5E1;
+    padding-bottom: 0.8mm;
+    margin: 0 0 2mm 0;
+  }
+  .side section, .main section {
+    margin-bottom: 3.4mm;
+  }
+  .side section:last-child, .main section:last-child {
+    margin-bottom: 0;
+  }
 
+  /* Sidebar items */
+  .kv { margin-bottom: 1.5mm; }
+  .kv:last-child { margin-bottom: 0; }
+  .kv .k {
+    display: block;
+    font-size: 7.3pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.4pt;
+    color: #64748B;
+  }
+  .kv .v {
+    display: block;
+    font-size: 8.2pt;
+    color: #0F172A;
+    word-break: break-word;
+  }
+
+  .lang { margin-bottom: 1.8mm; }
+  .lang:last-child { margin-bottom: 0; }
+  .lang-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .badge {
+    font-size: 7.6pt;
+    font-weight: 700;
+    color: #0B1B33;
+    background: #E2EEF2;
+    padding: 0.2mm 1.8mm;
+    border-radius: 3px;
+  }
+  .lang-note {
+    font-size: 7.7pt;
+    color: #475569;
+    margin-top: 0.3mm;
+  }
+
+  .skill { margin-bottom: 1.9mm; }
+  .skill:last-child { margin-bottom: 0; }
+  .skill-label {
+    font-size: 8pt;
+    font-weight: 700;
+    color: #0B1B33;
+  }
+  .skill-items {
+    font-size: 8pt;
+    color: #334155;
+  }
+  .interests {
+    font-size: 8pt;
+    color: #334155;
+  }
+
+  /* Main entries */
+  .entry { margin-bottom: 2.6mm; }
+  .entry:last-child { margin-bottom: 0; }
   .entry-head {
     display: flex;
     justify-content: space-between;
     align-items: baseline;
-    gap: 4mm;
+    gap: 3mm;
   }
-
-  .entry-title { font-weight: bold; color: #111827; }
-  .entry-org { font-weight: bold; color: #1f2937; }
-  .entry-date { font-size: 8.2pt; color: #4b5563; white-space: nowrap; }
-
-  .entry-sub { font-size: 8.3pt; color: #4b5563; margin-bottom: 0.4mm; }
-
-  ul { margin: 0.4mm 0 0 0; padding-left: 4mm; }
-  li { margin-bottom: 0.25mm; }
-
-  .cols { display: flex; gap: 7mm; }
-  .col { flex: 1; }
-
-  .skill-group { margin-bottom: 1mm; }
-  .skill-group:last-child { margin-bottom: 0; }
-  .skill-label { font-weight: bold; }
-
-  .lang-row { display: flex; justify-content: space-between; margin-bottom: 0.4mm; }
-  .lang-row:last-child { margin-bottom: 0; }
-  .lang-note { color: #6b7280; font-size: 8.2pt; }
-
-  .placeholder {
-    background: #fef3c7;
-    border-bottom: 1px dotted #b45309;
-    padding: 0 0.4mm;
-    color: #92400e;
+  .entry-title {
+    font-size: 9.1pt;
+    font-weight: 700;
+    color: #0B1B33;
+  }
+  .entry-date {
+    font-size: 7.9pt;
+    font-weight: 600;
+    color: #0D7180;
+    white-space: nowrap;
+  }
+  .entry-sub {
+    font-size: 8pt;
+    color: #475569;
+    margin: 0.2mm 0 0.8mm 0;
+  }
+  ul {
+    margin: 0;
+    padding-left: 3.8mm;
+  }
+  li {
+    margin-bottom: 0.65mm;
+    font-size: 8.4pt;
+    color: #1E293B;
+  }
+  li:last-child { margin-bottom: 0; }
+  .note {
+    margin: 0;
+    font-size: 8.3pt;
+    color: #334155;
   }
 
   footer {
-    margin-top: 2mm;
-    padding-top: 1mm;
-    border-top: 1px solid #d1d5db;
-    font-size: 7.8pt;
-    color: #6b7280;
+    margin-top: 3.5mm;
+    padding-top: 1.6mm;
+    border-top: 1px solid #CBD5E1;
     display: flex;
     justify-content: space-between;
+    font-size: 7.4pt;
+    color: #64748B;
   }
 </style>
 </head>
 <body>
-<div class="sheet">
-
+<div class="page">
   <header>
-    <div class="head-main">
+    <div class="head-text">
+      <div class="eyebrow">Tabellarischer Lebenslauf</div>
       <h1>Sebai Anes</h1>
-      <p class="target">Ich suche eine Ausbildung als Fachinformatiker/in — Anwendungsentwicklung, Systemintegration oder Daten- und Prozessanalyse</p>
-      <div class="contact">
-        <div><span class="placeholder">[Straße, Hausnummer, PLZ Ort, Algerien]</span> &nbsp;·&nbsp; <span class="placeholder">[Telefonnummer]</span> &nbsp;·&nbsp; <span class="placeholder">[Geburtsdatum]</span></div>
-        <div><a href="mailto:sebaianesmiloud@gmail.com">sebaianesmiloud@gmail.com</a> &nbsp;·&nbsp; linkedin.com/in/anesmiloudsebai &nbsp;·&nbsp; github.com/anesdevv</div>
-        <div>Algerien &nbsp;·&nbsp; umzugsbereit &nbsp;·&nbsp; Ausbildungsstart: August 2027</div>
-      </div>
+      <p class="headline">Ausbildung als Fachinformatiker – Anwendungsentwicklung</p>
+      <p class="subheadline">Auch interessiert an Systemintegration sowie Daten- und Prozessanalyse</p>
+      <div class="avail">Ausbildungsstart: August 2027 · Bundesweit umzugsbereit · Visum (§ 16a AufenthG) in Planung</div>
     </div>
-    <div class="photo">Lichtbild<br />(optional)</div>
+    
   </header>
 
-  <section>
-    <h2>Ausbildung</h2>
+  <div class="grid">
+    <aside class="side">
+      <section>
+        <h2>Kontakt</h2>
+        <div class="kv"><span class="k">Wohnort</span><span class="v">Tlemcen, Algerien (umzugsbereit)</span></div><div class="kv"><span class="k">E-Mail</span><span class="v"><a href="mailto:sebaianesmiloud@gmail.com">sebaianesmiloud@gmail.com</a></span></div><div class="kv"><span class="k">GitHub</span><span class="v"><a href="https://github.com/anesdevv">github.com/anesdevv</a></span></div><div class="kv"><span class="k">LinkedIn</span><span class="v"><a href="https://linkedin.com/in/anesmiloudsebai">linkedin.com/in/anesmiloudsebai</a></span></div><div class="kv"><span class="k">Portfolio</span><span class="v"><a href="https://anesdevv-portfolio.vercel.app">anesdevv-portfolio.vercel.app</a></span></div>
+      </section>
+      <section>
+        <h2>Sprachen</h2>
+        <div class="lang"><div class="lang-head"><strong>Deutsch</strong><span class="badge">A2</span></div><div class="lang-note">aktuell in Weiterbildung, Ziel B2 vor 08/2027</div></div><div class="lang"><div class="lang-head"><strong>Englisch</strong><span class="badge">B2</span></div><div class="lang-note">Arbeitssprache in Softwareprojekten</div></div><div class="lang"><div class="lang-head"><strong>Französisch</strong><span class="badge">A2</span></div><div class="lang-note">Grundkenntnisse</div></div><div class="lang"><div class="lang-head"><strong>Arabisch</strong><span class="badge">Muttersprache</span></div></div>
+      </section>
+      <section>
+        <h2>Kenntnisse</h2>
+        <div class="skill"><div class="skill-label">Programmiersprachen</div><div class="skill-items">Python, TypeScript, JavaScript, SQL, PL/pgSQL, Dart</div></div><div class="skill"><div class="skill-label">Web &amp; Desktop</div><div class="skill-items">Astro, React, Django, Tailwind CSS, PySide6 (Qt 6), Electron</div></div><div class="skill"><div class="skill-label">Datenbanken</div><div class="skill-items">PostgreSQL (RLS, GIN, Trigger), SQLite, Supabase</div></div><div class="skill"><div class="skill-label">Werkzeuge &amp; Qualität</div><div class="skill-items">Git, Cloudflare Workers, MCP, pytest, Vitest, technische Dokumentation</div></div>
+      </section>
+      <section>
+        <h2>Arbeitsweise</h2>
+        <div class="interests">Strukturierte Problemlösung · Eigenständige Umsetzung · Relationale Datenmodellierung · Testautomatisierung</div>
+      </section>
+      <section>
+        <h2>Interessen</h2>
+        <div class="interests">Softwarearchitektur · Datenbank-Optimierung · Deutsch lernen · Fußball</div>
+      </section>
+    </aside>
 
-    <div class="entry">
-      <div class="entry-head">
-        <div><span class="entry-title">Technicien Supérieur</span> <span class="entry-org">— Informatik</span></div>
-        <div class="entry-date">2024 – 2027</div>
-      </div>
-      <div class="entry-sub"><span class="placeholder">[Name und Ort der Schule]</span> · Algerien</div>
-      <ul>
-        <li>2 Jahre Studium mit integriertem 6-monatigem Praktikum · Schwerpunkt: Datenbanken, Systemarchitektur und Softwareentwicklung · Abschlussarbeit: <strong>RÉSIVO</strong> (Astro, PySide6, Supabase, PostgreSQL), entwickelt für die Direction des Ouvres Universitaires in Tlemcen</li>
-      </ul>
-    </div>
-
-    <div class="entry">
-      <div class="entry-head">
-        <div><span class="entry-title">Baccalauréat</span></div>
-        <div class="entry-date"><span class="placeholder">[Jahr]</span></div>
-      </div>
-      <div class="entry-sub"><span class="placeholder">[Name und Ort des Gymnasiums]</span> · Algerien</div>
-    </div>
-  </section>
-
-  <section>
-    <h2>Berufserfahrung</h2>
-
-    <div class="entry">
-      <div class="entry-head">
-        <div><span class="entry-org">Praktikum</span> <span class="entry-title">— Abschlussprojekt RÉSIVO</span></div>
-        <div class="entry-date">10/2026 – 04/2027</div>
-      </div>
-      <div class="entry-sub">Direction des Ouvres Universitaires, Cité Universitaire, Tlemcen · Algerien</div>
-      <ul>
-        <li>6-monatiges Praktikum im Studentenwohnheim der Universität Tlemcen</li>
-        <li>Entwicklung der Anwendung <strong>RÉSIVO</strong> als Abschlussprojekt (Prüfungsprojekt), Abschluss am 07. April 2027</li>
-      </ul>
-    </div>
-  </section>
-
-  <section>
-    <h2>Projekte</h2>
-
-    <div class="entry">
-      <div class="entry-head">
-        <div><span class="entry-org">RÉSIVO</span> <span class="entry-title">— Verwaltung von Studentenwohnheimen</span></div>
-        <div class="entry-date">2026 – 2027</div>
-      </div>
-      <div class="entry-sub">Direction des Ouvres Universitaires, Tlemcen · <em>Python, PySide6/Qt6, Astro 5, TypeScript, PostgreSQL, Supabase, Cloudflare Workers</em></div>
-      <ul>
-        <li>Komplettsystem mit drei Oberflächen: Web-Portal für Studierende, Desktop-Konsole für die Verwaltung und KI-Assistent (MCP-Server) für Auswertungen in natürlicher Sprache</li>
-        <li>PostgreSQL mit Row-Level-Security, <code>SECURITY DEFINER</code>-Funktionen, idempotenten Migrationen und PL/pgSQL-Funktionen</li>
-        <li>Prozessmodellierung für Wohnheimbewerbung (Anfrage → Prüfung → Genehmigung), Raumtransfer und Wartung (Offen → In Arbeit → Erledigt)</li>
-        <li>Import und Validierung des offiziellen Prüfungsregisters (CSV/Excel), KPI-Abfragen zu Auslastung und offenen Tickets, 23 automatisierte Tests (Pytest) und Vitest-Suite, Open Source (MIT-Lizenz)</li>
-      </ul>
-    </div>
-
-    <div class="entry">
-      <div class="entry-head">
-        <div><span class="entry-org">Ulvic Console</span> <span class="entry-title">— Ledger und Lagerverwaltung</span></div>
-        <div class="entry-date">2026</div>
-      </div>
-      <div class="entry-sub">Ulvik Print, Algier · <em>Next.js, React, TypeScript, Supabase</em></div>
-      <ul>
-        <li>Interne Anwendung für Umsatz, Kosten, Gewinn und Deckungsbeitrag sowie Lagerbestände in Echtzeit · Kalenderbasierte Ledger-Suche mit Notizen und Abbildung der Geschäftsprozesse</li>
-      </ul>
-    </div>
-
-    <div class="entry">
-      <div class="entry-head">
-        <div><span class="entry-org">FlowVoice</span> <span class="entry-title">— Lokale Sprachdiktat-App</span></div>
-        <div class="entry-date">2026</div>
-      </div>
-      <div class="entry-sub">Open Source · <em>Electron, JavaScript, Python, Whisper (offline)</em></div>
-      <ul>
-        <li>Desktop-App mit Offline-Spracherkennung: Die Transkription läuft vollständig auf dem eigenen Rechner — kein Cloud-Dienst, keine Accounts, keine Telemetrie · Schwebendes Overlay zur Eingabe in die gerade benutzte Anwendung</li>
-      </ul>
-    </div>
-
-    <div class="entry">
-      <div class="entry-head">
-        <div><span class="entry-org">Lycée Yaghmouracen</span> <span class="entry-title">— Schulverwaltung</span></div>
-        <div class="entry-date">2026</div>
-      </div>
-      <div class="entry-sub"><em>Python, PySide6/Qt6, SQLite, Pytest</em> — Schüler, Noten, Zeugnisse und Abschlüsse, getestet mit Pytest</div>
-    </div>
-
-    <div class="entry">
-      <div class="entry-head">
-        <div><span class="entry-org">Anes Journey</span> <span class="entry-title">— Produktivitäts-App</span></div>
-        <div class="entry-date">2026</div>
-      </div>
-      <div class="entry-sub"><em>Dart, Flutter, Supabase</em> — All-in-one-App für Gewohnheiten, Aufgaben und Tagesplanung</div>
-    </div>
-  </section>
-
-  <section>
-    <h2>Kenntnisse</h2>
-    <div class="cols">
-      <div class="col">
-        <div class="skill-group"><span class="skill-label">Programmiersprachen:</span> Python, TypeScript, JavaScript, SQL, PL/pgSQL, Dart</div>
-        <div class="skill-group"><span class="skill-label">Datenbanken:</span> PostgreSQL, SQLite, Supabase, Row-Level-Security, Stored Procedures, Migrationen</div>
-        <div class="skill-group"><span class="skill-label">Web &amp; Frontend:</span> Astro, React, Tailwind CSS, HTML, CSS, Astro SSR</div>
-      </div>
-      <div class="col">
-        <div class="skill-group"><span class="skill-label">Desktop &amp; Frameworks:</span> PySide6/Qt6, Electron, CustomTkinter</div>
-        <div class="skill-group"><span class="skill-label">Plattformen &amp; Werkzeuge:</span> Cloudflare Workers, MCP, Node.js, Supabase Edge Functions, Git, pytest, Vitest</div>
-        <div class="skill-group"><span class="skill-label">Arbeitsweise:</span> Git, Testautomatisierung, technische Dokumentation, Datenmodellierung</div>
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <h2>Sprachen</h2>
-    <div class="lang-row"><span>Deutsch</span><span>B1 <span class="lang-note">(in Weiterbildung, Ziel B2)</span></span></div>
-    <div class="lang-row"><span>Englisch</span><span>B2</span></div>
-    <div class="lang-row"><span>Französisch</span><span>C1</span></div>
-  </section>
-
-  <section>
-    <h2>Interessen</h2>
-    <div>Programmieren · Datenbanken und Datenvisualisierung · Künstliche Intelligenz · Deutsch lernen · Fußball</div>
-  </section>
+    <main class="main">
+      <section>
+        <h2>Kurzprofil</h2>
+        <p class="note">Technicien-Supérieur-Absolvent (Informatik) mit 6-monatiger Praxiserfahrung in der Entwicklung produktiver Web-, Desktop- und Datenbanksysteme. Ich übernehme Verantwortung von der Datenmodellierung bis zur getesteten Oberfläche und suche ab August 2027 einen Ausbildungsplatz als Fachinformatiker – Anwendungsentwicklung.</p>
+      </section>
+      <section>
+        <h2>Berufserfahrung &amp; Praktikum</h2>
+        <div class="entry"><div class="entry-head"><span class="entry-title">Praktikant Softwareentwicklung (Abschlussprojekt RÉSIVO)</span><span class="entry-date">10/2026 – 04/2027</span></div><div class="entry-sub">Direction des Œuvres Universitaires, Cité Universitaire Tlemcen · Algerien</div><ul><li>6-monatiges Pflichtpraktikum im Studentenwohnheim der Universität Tlemcen: Konzeption und Umsetzung der Plattform RÉSIVO als Prüfungs- und Abschlussarbeit.</li><li>Entwicklung von drei gekoppelten Komponenten: Astro-/TypeScript-Webportal für Studierende, PySide6-Desktop-Konsole mit 2-Sekunden-Live-Sync für das Personal und OAuth-geschützter Cloudflare-Workers-MCP-Server.</li><li>Aufbau des PostgreSQL-Datenmodells (29 Migrationen, Row Level Security, SECURITY DEFINER-RPCs), CSV/Excel-Registerimport sowie automatisierte Test-Suites (pytest &amp; Vitest).</li></ul></div>
+      </section>
+      <section>
+        <h2>Ausgewählte Softwareprojekte</h2>
+        <div class="entry"><div class="entry-head"><span class="entry-title">GMAO Stations — Wartungs- &amp; Ticketplattform</span><span class="entry-date">12/2026</span></div><div class="entry-sub">Python, Django, SQLite, Tailwind CSS · <a href="https://github.com/anesdevv/gmao-stations">GitHub</a></div><ul><li>Umsetzung eines 5-stufigen Störungs-Workflows (PAN-XXX) mit fünf rollenbasierten Arbeitsbereichen (@role_required), atomarer Referenzvergabe und 1:1-Einsatzberichten.</li></ul></div><div class="entry"><div class="entry-head"><span class="entry-title">Claim Photo Vault — Kfz-Schadenarchiv (Odoo 14)</span><span class="entry-date">11/2026</span></div><div class="entry-sub">Python, Odoo 14, PostgreSQL (3NF, PL/pgSQL) · <a href="https://github.com/anesdevv/claim-photo-vault-odoo14">GitHub</a></div><ul><li>3NF-Datenbankschema mit pg_trgm-GIN-Indizes (20,7 ms bei 100.000 Fotos), SHA-256-Deduplikation, Pflichtkategorie-Trigger und unveränderlichem Audit-Log.</li></ul></div><div class="entry"><div class="entry-head"><span class="entry-title">FlowVoice — Lokale Offline-Sprachdiktat-App</span><span class="entry-date">2026</span></div><div class="entry-sub">Electron, Python, faster-whisper · <a href="https://github.com/anesdevv/flow-voice">GitHub</a></div><ul><li>Datenschutzfreundliche Windows-Desktop-App mit lokalem WebSocket-Server (127.0.0.1:48123), F8-Global-Hotkey und CPU-Transkription ohne Cloud oder Telemetrie.</li></ul></div>
+      </section>
+      <section>
+        <h2>Bildungsweg</h2>
+        <div class="entry"><div class="entry-head"><span class="entry-title">Technicien Supérieur — Informatik</span><span class="entry-date">2024 – 04/2027</span></div><div class="entry-sub">Berufsqualifizierendes Studium (2 Jahre Theorie + 6 Monate Praxis) · Algerien</div><p class="note">Schwerpunkte: Relationale Datenbanken, Systemarchitektur und Softwareentwicklung. Abschlussarbeit: RÉSIVO.</p></div><div class="entry"><div class="entry-head"><span class="entry-title">Algerisches Baccalauréat</span><span class="entry-date">Bis 2024</span></div><div class="entry-sub">Allgemeine Hochschulreife-Äquivalent (Abitur-Vergleich) · Algerien</div></div>
+      </section>
+    </main>
+  </div>
 
   <footer>
-    <span>Sebai Anes · Lebenslauf · Stand: <span class="placeholder">[Monat Jahr]</span></span>
-    <span>github.com/anesdevv · anesdevv-portfolio.vercel.app</span>
+    <span>Sebai Anes · Stand: Januar 2027</span>
+    <span>Vollständige Kontaktdaten, Passfoto und beglaubigte Zeugnisse auf Anfrage bzw. in der Direktbewerbung.</span>
   </footer>
-
 </div>
 </body>
 </html>

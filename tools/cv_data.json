@@ -1,0 +1,121 @@
+{
+  "name": "Sebai Anes",
+  "headline": "Ausbildung als Fachinformatiker – Anwendungsentwicklung",
+  "subheadline": "Auch interessiert an Systemintegration sowie Daten- und Prozessanalyse",
+  "availability": "Ausbildungsstart: August 2027 · Bundesweit umzugsbereit · Visum (§ 16a AufenthG) in Planung",
+  "location_public": "Tlemcen, Algerien (umzugsbereit)",
+  "email": "sebaianesmiloud@gmail.com",
+  "linkedin": "linkedin.com/in/anesmiloudsebai",
+  "github": "github.com/anesdevv",
+  "portfolio": "anesdevv-portfolio.vercel.app",
+  "private_application_fields": {
+    "address": "",
+    "phone": "",
+    "birthdate_and_place": "",
+    "nationality": "Algerisch",
+    "ts_school": "",
+    "bac_year": "",
+    "bac_school": "",
+    "photo_path": ""
+  },
+  "languages": [
+    {
+      "name": "Deutsch",
+      "level": "A2",
+      "note": "aktuell in Weiterbildung, Ziel B2 vor 08/2027"
+    },
+    {
+      "name": "Englisch",
+      "level": "B2",
+      "note": "Arbeitssprache in Softwareprojekten"
+    },
+    {
+      "name": "Französisch",
+      "level": "A2",
+      "note": "Grundkenntnisse"
+    },
+    {
+      "name": "Arabisch",
+      "level": "Muttersprache",
+      "note": ""
+    }
+  ],
+  "skills": [
+    {
+      "label": "Programmiersprachen",
+      "items": "Python, TypeScript, JavaScript, SQL, PL/pgSQL, Dart"
+    },
+    {
+      "label": "Web & Desktop",
+      "items": "Astro, React, Django, Tailwind CSS, PySide6 (Qt 6), Electron"
+    },
+    {
+      "label": "Datenbanken",
+      "items": "PostgreSQL (RLS, GIN, Trigger), SQLite, Supabase"
+    },
+    {
+      "label": "Werkzeuge & Qualität",
+      "items": "Git, Cloudflare Workers, MCP, pytest, Vitest, technische Dokumentation"
+    }
+  ],
+  "profile_summary": "Technicien-Supérieur-Absolvent (Informatik) mit 6-monatiger Praxiserfahrung in der Entwicklung produktiver Web-, Desktop- und Datenbanksysteme. Ich übernehme Verantwortung von der Datenmodellierung bis zur getesteten Oberfläche und suche ab August 2027 einen Ausbildungsplatz als Fachinformatiker – Anwendungsentwicklung.",
+  "strengths": "Strukturierte Problemlösung · Eigenständige Umsetzung · Relationale Datenmodellierung · Testautomatisierung",
+  "interests": "Softwarearchitektur · Datenbank-Optimierung · Deutsch lernen · Fußball",
+  "experience": [
+    {
+      "date": "10/2026 – 04/2027",
+      "title": "Praktikant Softwareentwicklung (Abschlussprojekt RÉSIVO)",
+      "org": "Direction des Œuvres Universitaires, Cité Universitaire Tlemcen · Algerien",
+      "bullets": [
+        "6-monatiges Pflichtpraktikum im Studentenwohnheim der Universität Tlemcen: Konzeption und Umsetzung der Plattform RÉSIVO als Prüfungs- und Abschlussarbeit.",
+        "Entwicklung von drei gekoppelten Komponenten: Astro-/TypeScript-Webportal für Studierende, PySide6-Desktop-Konsole mit 2-Sekunden-Live-Sync für das Personal und OAuth-geschützter Cloudflare-Workers-MCP-Server.",
+        "Aufbau des PostgreSQL-Datenmodells (29 Migrationen, Row Level Security, SECURITY DEFINER-RPCs), CSV/Excel-Registerimport sowie automatisierte Test-Suites (pytest & Vitest)."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "date": "12/2026",
+      "title": "GMAO Stations — Wartungs- & Ticketplattform",
+      "meta": "Python, Django, SQLite, Tailwind CSS",
+      "repo": "github.com/anesdevv/gmao-stations",
+      "bullets": [
+        "Umsetzung eines 5-stufigen Störungs-Workflows (PAN-XXX) mit fünf rollenbasierten Arbeitsbereichen (@role_required), atomarer Referenzvergabe und 1:1-Einsatzberichten."
+      ]
+    },
+    {
+      "date": "11/2026",
+      "title": "Claim Photo Vault — Kfz-Schadenarchiv (Odoo 14)",
+      "meta": "Python, Odoo 14, PostgreSQL (3NF, PL/pgSQL)",
+      "repo": "github.com/anesdevv/claim-photo-vault-odoo14",
+      "bullets": [
+        "3NF-Datenbankschema mit pg_trgm-GIN-Indizes (20,7 ms bei 100.000 Fotos), SHA-256-Deduplikation, Pflichtkategorie-Trigger und unveränderlichem Audit-Log."
+      ]
+    },
+    {
+      "date": "2026",
+      "title": "FlowVoice — Lokale Offline-Sprachdiktat-App",
+      "meta": "Electron, Python, faster-whisper",
+      "repo": "github.com/anesdevv/flow-voice",
+      "bullets": [
+        "Datenschutzfreundliche Windows-Desktop-App mit lokalem WebSocket-Server (127.0.0.1:48123), F8-Global-Hotkey und CPU-Transkription ohne Cloud oder Telemetrie."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "date": "2024 – 04/2027",
+      "title": "Technicien Supérieur — Informatik",
+      "sub": "Berufsqualifizierendes Studium (2 Jahre Theorie + 6 Monate Praxis) · Algerien",
+      "note": "Schwerpunkte: Relationale Datenbanken, Systemarchitektur und Softwareentwicklung. Abschlussarbeit: RÉSIVO."
+    },
+    {
+      "date": "Bis 2024",
+      "title": "Algerisches Baccalauréat",
+      "sub": "Allgemeine Hochschulreife-Äquivalent (Abitur-Vergleich) · Algerien",
+      "note": ""
+    }
+  ],
+  "footer_date": "Stand: Januar 2027",
+  "footer_note": "Vollständige Kontaktdaten, Passfoto und beglaubigte Zeugnisse auf Anfrage bzw. in der Direktbewerbung."
+}

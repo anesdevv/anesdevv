@@ -1,68 +1,63 @@
 # Lebenslauf — Sebai Anes
 
-> **Ich suche eine Ausbildung als Fachinformatiker/in** — Anwendungsentwicklung, Systemintegration oder Daten- und Prozessanalyse.
->
-> ⚠️ Diese Datei ist die editierbare Version. Die versandfertige PDF-Version liegt hier: **[Lebenslauf.pdf](Lebenslauf.pdf)**.
-> Alle mit `⚠️` markierten Stellen bitte noch ausfüllen.
+**Ausbildung als Fachinformatiker – Anwendungsentwicklung**  
+*Auch interessiert an Systemintegration sowie Daten- und Prozessanalyse*
 
-`[Straße, Hausnummer, PLZ Ort, Algerien]` · `[Telefonnummer]` · `[Geburtsdatum]`
+Ausbildungsstart: August 2027 · Bundesweit umzugsbereit · Visum (§ 16a AufenthG) in Planung
 
-**sebaianesmiloud@gmail.com** · [linkedin.com/in/anesmiloudsebai](https://linkedin.com/in/anesmiloudsebai) · [github.com/anesdevv](https://github.com/anesdevv)
-Algerien · umzugsbereit · Ausbildungsstart: August 2027
-
----
-
-## Ausbildung
-
-### ⚠️ Technicien Supérieur — Informatik · 2024 – 2027
-`[Name und Ort der Schule]` · Algerien
-
-- **2 Jahre Studium** mit integriertem **6-monatigem Praktikum**; Schwerpunkt: Datenbanken, Systemarchitektur und Softwareentwicklung
-- Abschlussarbeit: **RÉSIVO** — Verwaltungssystem für Studentenwohnheime (Astro, PySide6, Supabase, PostgreSQL), entwickelt für die *Direction des Ouvres Universitaires* in Tlemcen
-
-### ⚠️ Baccalauréat · `[Jahr]`
-`[Name und Ort des Gymnasiums]` · Algerien
+- **Wohnort:** Tlemcen, Algerien (umzugsbereit)
+- **E-Mail:** sebaianesmiloud@gmail.com
+- **GitHub:** https://github.com/anesdevv
+- **LinkedIn:** https://linkedin.com/in/anesmiloudsebai
+- **Portfolio:** https://anesdevv-portfolio.vercel.app
+- **PDF-Version:** [Lebenslauf.pdf](Lebenslauf.pdf)
 
 ---
 
-## Berufserfahrung
+## Kurzprofil
 
-### Praktikum — Abschlussprojekt RÉSIVO · 10/2026 – 04/2027
-Direction des Ouvres Universitaires, Cité Universitaire, Tlemcen · Algerien
-
-- 6-monatiges Praktikum im Studentenwohnheim der Universität Tlemcen
-- Entwicklung der Anwendung **RÉSIVO** als Abschlussprojekt (Prüfungsprojekt), Abschluss am 07. April 2027
+Technicien-Supérieur-Absolvent (Informatik) mit 6-monatiger Praxiserfahrung in der Entwicklung produktiver Web-, Desktop- und Datenbanksysteme. Ich übernehme Verantwortung von der Datenmodellierung bis zur getesteten Oberfläche und suche ab August 2027 einen Ausbildungsplatz als Fachinformatiker – Anwendungsentwicklung.
 
 ---
 
-## Projekte
+## Berufserfahrung & Praktikum
 
-### RÉSIVO — Verwaltung von Studentenwohnheimen · 2026 – 2027
-*Direction des Ouvres Universitaires, Tlemcen* — Python, PySide6/Qt6, Astro 5, TypeScript, PostgreSQL, Supabase, Cloudflare Workers
+### Praktikant Softwareentwicklung (Abschlussprojekt RÉSIVO) · 10/2026 – 04/2027
+*Direction des Œuvres Universitaires, Cité Universitaire Tlemcen · Algerien*
 
-- Komplettsystem mit drei Oberflächen: Web-Portal für Studierende, Desktop-Konsole für die Verwaltung und KI-Assistent (MCP-Server) für Auswertungen in natürlicher Sprache
-- PostgreSQL mit Row-Level-Security, `SECURITY DEFINER`-Funktionen, idempotenten Migrationen und PL/pgSQL-Funktionen
-- Prozessmodellierung für Wohnheimbewerbung (Anfrage → Prüfung → Genehmigung), Raumtransfer und Wartung (Offen → In Arbeit → Erledigt)
-- Import und Validierung des offiziellen Prüfungsregisters (CSV/Excel), KPI-Abfragen zu Auslastung und offenen Tickets
-- 23 automatisierte Tests (Pytest) und Vitest-Suite; Open Source (MIT-Lizenz)
+- 6-monatiges Pflichtpraktikum im Studentenwohnheim der Universität Tlemcen: Konzeption und Umsetzung der Plattform RÉSIVO als Prüfungs- und Abschlussarbeit.
+- Entwicklung von drei gekoppelten Komponenten: Astro-/TypeScript-Webportal für Studierende, PySide6-Desktop-Konsole mit 2-Sekunden-Live-Sync für das Personal und OAuth-geschützter Cloudflare-Workers-MCP-Server.
+- Aufbau des PostgreSQL-Datenmodells (29 Migrationen, Row Level Security, SECURITY DEFINER-RPCs), CSV/Excel-Registerimport sowie automatisierte Test-Suites (pytest & Vitest).
 
-### Ulvic Console — Ledger und Lagerverwaltung · 2026
-*Ulvik Print, Algier* — Next.js, React, TypeScript, Supabase
+---
 
-- Interne Anwendung für Umsatz, Kosten, Gewinn und Deckungsbeitrag sowie Lagerbestände in Echtzeit
-- Kalenderbasierte Ledger-Suche mit Notizen und Abbildung der Geschäftsprozesse
+## Ausgewählte Softwareprojekte
 
-### FlowVoice — Lokale Sprachdiktat-App · 2026
-*Open Source* — Electron, JavaScript, Python, Whisper (offline)
+### GMAO Stations — Wartungs- & Ticketplattform · 12/2026
+*Python, Django, SQLite, Tailwind CSS · https://github.com/anesdevv/gmao-stations*
 
-- Desktop-App mit Offline-Spracherkennung: Die Transkription läuft vollständig auf dem eigenen Rechner — kein Cloud-Dienst, keine Accounts, keine Telemetrie
-- Schwebendes Overlay zur Eingabe in die gerade benutzte Anwendung
+- Umsetzung eines 5-stufigen Störungs-Workflows (PAN-XXX) mit fünf rollenbasierten Arbeitsbereichen (@role_required), atomarer Referenzvergabe und 1:1-Einsatzberichten.
 
-### Lycée Yaghmouracen — Schulverwaltung · 2026
-Python, PySide6/Qt6, SQLite, Pytest — Schüler, Noten, Zeugnisse und Abschlüsse, getestet mit Pytest
+### Claim Photo Vault — Kfz-Schadenarchiv (Odoo 14) · 11/2026
+*Python, Odoo 14, PostgreSQL (3NF, PL/pgSQL) · https://github.com/anesdevv/claim-photo-vault-odoo14*
 
-### Anes Journey — Produktivitäts-App · 2026
-Dart, Flutter, Supabase — All-in-one-App für Gewohnheiten, Aufgaben und Tagesplanung
+- 3NF-Datenbankschema mit pg_trgm-GIN-Indizes (20,7 ms bei 100.000 Fotos), SHA-256-Deduplikation, Pflichtkategorie-Trigger und unveränderlichem Audit-Log.
+
+### FlowVoice — Lokale Offline-Sprachdiktat-App · 2026
+*Electron, Python, faster-whisper · https://github.com/anesdevv/flow-voice*
+
+- Datenschutzfreundliche Windows-Desktop-App mit lokalem WebSocket-Server (127.0.0.1:48123), F8-Global-Hotkey und CPU-Transkription ohne Cloud oder Telemetrie.
+
+---
+
+## Bildungsweg
+
+### Technicien Supérieur — Informatik · 2024 – 04/2027
+*Berufsqualifizierendes Studium (2 Jahre Theorie + 6 Monate Praxis) · Algerien*
+Schwerpunkte: Relationale Datenbanken, Systemarchitektur und Softwareentwicklung. Abschlussarbeit: RÉSIVO.
+
+### Algerisches Baccalauréat · Bis 2024
+*Allgemeine Hochschulreife-Äquivalent (Abitur-Vergleich) · Algerien*
 
 ---
 
@@ -71,28 +66,31 @@ Dart, Flutter, Supabase — All-in-one-App für Gewohnheiten, Aufgaben und Tages
 | Bereich | Kenntnisse |
 |---|---|
 | **Programmiersprachen** | Python, TypeScript, JavaScript, SQL, PL/pgSQL, Dart |
-| **Datenbanken** | PostgreSQL, SQLite, Supabase, Row-Level-Security, Stored Procedures, Migrationen |
-| **Web & Frontend** | Astro, React, Tailwind CSS, HTML, CSS, Astro SSR |
-| **Desktop & Frameworks** | PySide6/Qt6, Electron, CustomTkinter |
-| **Plattformen & Werkzeuge** | Cloudflare Workers, MCP, Node.js, Supabase Edge Functions, Git, pytest, Vitest |
-| **Arbeitsweise** | Git, Testautomatisierung, technische Dokumentation, Datenmodellierung |
+| **Web & Desktop** | Astro, React, Django, Tailwind CSS, PySide6 (Qt 6), Electron |
+| **Datenbanken** | PostgreSQL (RLS, GIN, Trigger), SQLite, Supabase |
+| **Werkzeuge & Qualität** | Git, Cloudflare Workers, MCP, pytest, Vitest, technische Dokumentation |
 
 ---
 
 ## Sprachen
 
-| Sprache | Niveau |
-|---|---|
-| Deutsch | **B1** — in Weiterbildung, Ziel **B2** |
-| Englisch | **B2** |
-| Französisch | **C1** |
+| Sprache | Niveau | Hinweis |
+|---|---|---|
+| Deutsch | **A2** | aktuell in Weiterbildung, Ziel B2 vor 08/2027 |
+| Englisch | **B2** | Arbeitssprache in Softwareprojekten |
+| Französisch | **A2** | Grundkenntnisse |
+| Arabisch | **Muttersprache** |  |
+
+---
+
+## Arbeitsweise
+
+Strukturierte Problemlösung · Eigenständige Umsetzung · Relationale Datenmodellierung · Testautomatisierung
 
 ---
 
 ## Interessen
 
-Programmieren · Datenbanken und Datenvisualisierung · Künstliche Intelligenz · Deutsch lernen · Fußball
+Softwarearchitektur · Datenbank-Optimierung · Deutsch lernen · Fußball
 
----
-
-<sub>Sebai Anes · Lebenslauf · Stand: ⚠️ `[Monat Jahr]` · [github.com/anesdevv](https://github.com/anesdevv) · [anesdevv-portfolio.vercel.app](https://anesdevv-portfolio.vercel.app/)</sub>
+<sub>Sebai Anes · Stand: Januar 2027 · Vollständige Kontaktdaten, Passfoto und beglaubigte Zeugnisse auf Anfrage bzw. in der Direktbewerbung.</sub>
