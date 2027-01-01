@@ -91,6 +91,6 @@ Strukturierte Problemlösung · Eigenständige Umsetzung · Relationale Datenmod
 
 ## Interessen
 
-Softwarearchitektur · Datenbank-Optimierung · Deutsch lernen · Fußball
+Softwarearchitektur · Datenbank-Optimierung · Deutsch lernen · Schach · Boxen
 
 <sub>Sebai Anes · Stand: Januar 2027 · Vollständige Kontaktdaten, Passfoto und beglaubigte Zeugnisse auf Anfrage bzw. in der Direktbewerbung.</sub>
